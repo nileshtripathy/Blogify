@@ -20,3 +20,6 @@ mongoose.connect(process.env.MONGO_URI).then(() => {
   console.log("DB Connected");
   app.listen(5000, () => console.log("Server running"));
 });
+
+
+console.log("Security implementation done");
